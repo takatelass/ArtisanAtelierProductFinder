@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-08 13:06:28",
+  "updatedAt": "2026-12-05 14:33:18",
   "products": [
     {
       "maker": "株式会社足立",
@@ -53,7 +53,7 @@
         },
         {
           "color": "ディープブルー",
-          "quantity": 2,
+          "quantity": 1,
           "status": "matched"
         }
       ]
@@ -165,12 +165,12 @@
       "smartRegiStock": [
         {
           "color": "オーシャンブルー",
-          "quantity": 0,
+          "quantity": 1,
           "status": "matched"
         },
         {
           "color": "ディープブルー",
-          "quantity": 0,
+          "quantity": 1,
           "status": "matched"
         }
       ]
@@ -289,7 +289,7 @@
         },
         {
           "color": "ディープブルー",
-          "quantity": 1,
+          "quantity": 2,
           "status": "matched"
         }
       ]
@@ -517,7 +517,7 @@
       "smartRegiStock": [
         {
           "color": "オーシャンブルー",
-          "quantity": 2,
+          "quantity": 1,
           "status": "matched"
         },
         {
@@ -698,7 +698,7 @@
       "smartRegiStock": [
         {
           "color": "イエロー",
-          "quantity": 0,
+          "quantity": 1,
           "status": "matched"
         },
         {
@@ -1920,7 +1920,7 @@
         },
         {
           "color": "ダークグレージュ",
-          "quantity": 3,
+          "quantity": 2,
           "status": "matched"
         },
         {
@@ -1973,7 +1973,7 @@
       "smartRegiStock": [
         {
           "color": "アソート",
-          "quantity": 7,
+          "quantity": 6,
           "status": "matched"
         }
       ]
@@ -2030,7 +2030,7 @@
         },
         {
           "color": "ネイビー",
-          "quantity": 9,
+          "quantity": 8,
           "status": "matched"
         },
         {
@@ -2148,7 +2148,7 @@
       "smartRegiStock": [
         {
           "color": "コーヒー",
-          "quantity": 2,
+          "quantity": 3,
           "status": "matched"
         },
         {
@@ -2213,7 +2213,7 @@
       "smartRegiStock": [
         {
           "color": "ティーグリーン",
-          "quantity": 1,
+          "quantity": 0,
           "status": "matched"
         },
         {
@@ -2338,12 +2338,12 @@
       "smartRegiStock": [
         {
           "color": "コーヒー",
-          "quantity": 2,
+          "quantity": 3,
           "status": "matched"
         },
         {
           "color": "ティーグリーン",
-          "quantity": 2,
+          "quantity": 0,
           "status": "matched"
         },
         {
@@ -2463,7 +2463,7 @@
       "smartRegiStock": [
         {
           "color": "ネイビー",
-          "quantity": 3,
+          "quantity": 2,
           "status": "matched"
         }
       ]
@@ -2820,7 +2820,7 @@
       "smartRegiStock": [
         {
           "color": "オリーブ",
-          "quantity": 1,
+          "quantity": 0,
           "status": "matched"
         },
         {
@@ -2970,7 +2970,7 @@
         },
         {
           "color": "ブラック",
-          "quantity": 0,
+          "quantity": 1,
           "status": "matched"
         },
         {
@@ -3510,12 +3510,12 @@
       "smartRegiStock": [
         {
           "color": "チョコ",
-          "quantity": 2,
+          "quantity": 3,
           "status": "matched"
         },
         {
           "color": "ブラック",
-          "quantity": 2,
+          "quantity": 3,
           "status": "matched"
         },
         {
@@ -3575,7 +3575,7 @@
         },
         {
           "color": "ブラウン",
-          "quantity": 3,
+          "quantity": 2,
           "status": "matched"
         },
         {
@@ -3651,12 +3651,12 @@
         },
         {
           "color": "ブルー",
-          "quantity": 2,
+          "quantity": 1,
           "status": "matched"
         },
         {
           "color": "ミッドナイト",
-          "quantity": 1,
+          "quantity": 2,
           "status": "matched"
         }
       ]
@@ -3711,7 +3711,7 @@
         },
         {
           "color": "ブラック",
-          "quantity": 2,
+          "quantity": 1,
           "status": "matched"
         }
       ]
@@ -3831,7 +3831,7 @@
         },
         {
           "color": "ブラック",
-          "quantity": 0,
+          "quantity": 1,
           "status": "matched"
         }
       ]
@@ -3950,7 +3950,7 @@
         },
         {
           "color": "ブラック",
-          "quantity": 0,
+          "quantity": 1,
           "status": "matched"
         },
         {
@@ -4072,17 +4072,17 @@
       "smartRegiStock": [
         {
           "color": "チョコ",
-          "quantity": 1,
-          "status": "matched"
-        },
-        {
-          "color": "ブラック",
           "quantity": 2,
           "status": "matched"
         },
         {
+          "color": "ブラック",
+          "quantity": 1,
+          "status": "matched"
+        },
+        {
           "color": "ブルー",
-          "quantity": 3,
+          "quantity": 2,
           "status": "matched"
         }
       ]
@@ -4143,7 +4143,7 @@
         },
         {
           "color": "ブルー",
-          "quantity": 3,
+          "quantity": 2,
           "status": "matched"
         }
       ]
@@ -4194,17 +4194,17 @@
       "smartRegiStock": [
         {
           "color": "ダークブラウン",
-          "quantity": 3,
+          "quantity": 1,
           "status": "matched"
         },
         {
           "color": "ブラウン",
-          "quantity": 3,
+          "quantity": 4,
           "status": "matched"
         },
         {
           "color": "ブラック",
-          "quantity": 2,
+          "quantity": 4,
           "status": "matched"
         }
       ]
@@ -4259,7 +4259,7 @@
         },
         {
           "color": "ブラウン",
-          "quantity": 2,
+          "quantity": 3,
           "status": "matched"
         },
         {
@@ -4326,7 +4326,7 @@
         },
         {
           "color": "ブルー",
-          "quantity": 2,
+          "quantity": 3,
           "status": "matched"
         }
       ]
@@ -4383,7 +4383,7 @@
         },
         {
           "color": "ブラック",
-          "quantity": 2,
+          "quantity": 1,
           "status": "matched"
         }
       ]
@@ -4717,12 +4717,12 @@
       "smartRegiStock": [
         {
           "color": "ネイビー",
-          "quantity": 1,
+          "quantity": 3,
           "status": "matched"
         },
         {
           "color": "ブラック",
-          "quantity": 3,
+          "quantity": 2,
           "status": "matched"
         }
       ]
@@ -4775,7 +4775,7 @@
       "smartRegiStock": [
         {
           "color": "ダークブラウン",
-          "quantity": 0,
+          "quantity": 1,
           "status": "matched"
         },
         {
@@ -5135,7 +5135,7 @@
       "smartRegiStock": [
         {
           "color": "グレー",
-          "quantity": 0,
+          "quantity": 2,
           "status": "matched"
         },
         {
@@ -5264,7 +5264,7 @@
         },
         {
           "color": "シエロ",
-          "quantity": 2,
+          "quantity": 1,
           "status": "matched"
         },
         {
@@ -5395,12 +5395,12 @@
         },
         {
           "color": "タン",
-          "quantity": 1,
+          "quantity": 2,
           "status": "matched"
         },
         {
           "color": "ブラック",
-          "quantity": 1,
+          "quantity": 0,
           "status": "matched"
         }
       ]
@@ -5460,7 +5460,7 @@
         },
         {
           "color": "ブラック",
-          "quantity": 1,
+          "quantity": 2,
           "status": "matched"
         }
       ]
@@ -5517,7 +5517,7 @@
         },
         {
           "color": "ノクターン",
-          "quantity": 3,
+          "quantity": 2,
           "status": "matched"
         }
       ]
@@ -6017,7 +6017,7 @@
       "smartRegiStock": [
         {
           "color": "ネイビー",
-          "quantity": 3,
+          "quantity": 2,
           "status": "matched"
         },
         {
@@ -6138,12 +6138,12 @@
       "smartRegiStock": [
         {
           "color": "ネイビー",
-          "quantity": 0,
+          "quantity": 2,
           "status": "matched"
         },
         {
           "color": "ブラック",
-          "quantity": 4,
+          "quantity": 5,
           "status": "matched"
         }
       ]
@@ -6511,7 +6511,7 @@
       "smartRegiStock": [
         {
           "color": "ネイビー",
-          "quantity": 0,
+          "quantity": 2,
           "status": "matched"
         },
         {
@@ -6642,7 +6642,7 @@
         },
         {
           "color": "ブラック",
-          "quantity": 1,
+          "quantity": 0,
           "status": "matched"
         }
       ]
@@ -6695,12 +6695,12 @@
         },
         {
           "color": "ネイビー",
-          "quantity": 4,
+          "quantity": 3,
           "status": "matched"
         },
         {
           "color": "ブラック",
-          "quantity": 2,
+          "quantity": 3,
           "status": "matched"
         }
       ]
@@ -6748,7 +6748,7 @@
       "smartRegiStock": [
         {
           "color": "チョコ",
-          "quantity": 3,
+          "quantity": 4,
           "status": "matched"
         },
         {
@@ -6758,7 +6758,7 @@
         },
         {
           "color": "ブラック",
-          "quantity": 3,
+          "quantity": 2,
           "status": "matched"
         }
       ]
@@ -6812,7 +6812,7 @@
         },
         {
           "color": "ネイビー",
-          "quantity": 3,
+          "quantity": 4,
           "status": "matched"
         },
         {
@@ -7064,7 +7064,7 @@
       "smartRegiStock": [
         {
           "color": "コニャック",
-          "quantity": 1,
+          "quantity": 2,
           "status": "matched"
         },
         {
@@ -7424,12 +7424,12 @@
       "smartRegiStock": [
         {
           "color": "グリージオ",
-          "quantity": 2,
+          "quantity": 3,
           "status": "matched"
         },
         {
           "color": "コニャック",
-          "quantity": 1,
+          "quantity": 2,
           "status": "matched"
         },
         {
@@ -7600,7 +7600,7 @@
         },
         {
           "color": "コニャック",
-          "quantity": 1,
+          "quantity": 2,
           "status": "matched"
         },
         {
@@ -7888,7 +7888,7 @@
       "smartRegiStock": [
         {
           "color": "グレー",
-          "quantity": 1,
+          "quantity": 2,
           "status": "matched"
         },
         {
@@ -8014,12 +8014,12 @@
       "smartRegiStock": [
         {
           "color": "グレージュ",
-          "quantity": 1,
+          "quantity": 2,
           "status": "matched"
         },
         {
           "color": "マロン",
-          "quantity": 1,
+          "quantity": 2,
           "status": "matched"
         }
       ]
@@ -8135,7 +8135,7 @@
       "smartRegiStock": [
         {
           "color": "カーキ",
-          "quantity": 2,
+          "quantity": 1,
           "status": "matched"
         },
         {
@@ -8310,7 +8310,7 @@
         },
         {
           "color": "グレー",
-          "quantity": 3,
+          "quantity": 2,
           "status": "matched"
         },
         {
@@ -8446,7 +8446,7 @@
         },
         {
           "color": "ネイビー",
-          "quantity": 0,
+          "quantity": 2,
           "status": "matched"
         }
       ]
@@ -8575,7 +8575,7 @@
         },
         {
           "color": "グレー",
-          "quantity": 3,
+          "quantity": 1,
           "status": "matched"
         },
         {
@@ -8636,12 +8636,12 @@
         },
         {
           "color": "サンド",
-          "quantity": 0,
+          "quantity": 1,
           "status": "matched"
         },
         {
           "color": "ミックスグレー",
-          "quantity": 0,
+          "quantity": 1,
           "status": "matched"
         },
         {
@@ -8703,12 +8703,12 @@
         },
         {
           "color": "グレー",
-          "quantity": 1,
+          "quantity": 3,
           "status": "matched"
         },
         {
           "color": "グレージュ",
-          "quantity": 2,
+          "quantity": 3,
           "status": "matched"
         }
       ]
@@ -8760,12 +8760,12 @@
       "smartRegiStock": [
         {
           "color": "シルバーグレー",
-          "quantity": 1,
+          "quantity": 2,
           "status": "matched"
         },
         {
           "color": "ブラック",
-          "quantity": 0,
+          "quantity": 1,
           "status": "matched"
         }
       ]
@@ -9104,7 +9104,7 @@
         },
         {
           "color": "ディープブルー",
-          "quantity": 1,
+          "quantity": 2,
           "status": "matched"
         }
       ]
@@ -9160,12 +9160,12 @@
         },
         {
           "color": "サンド",
-          "quantity": 2,
+          "quantity": 1,
           "status": "matched"
         },
         {
           "color": "ミックスグレー",
-          "quantity": 0,
+          "quantity": 1,
           "status": "matched"
         },
         {
@@ -9486,12 +9486,12 @@
       "smartRegiStock": [
         {
           "color": "オフホワイト",
-          "quantity": 2,
+          "quantity": 3,
           "status": "matched"
         },
         {
           "color": "グレー",
-          "quantity": 3,
+          "quantity": 2,
           "status": "matched"
         },
         {
@@ -9816,7 +9816,7 @@
         },
         {
           "color": "ブラック",
-          "quantity": 1,
+          "quantity": 0,
           "status": "matched"
         }
       ]
@@ -10125,7 +10125,7 @@
         },
         {
           "color": "グレー",
-          "quantity": 0,
+          "quantity": 2,
           "status": "matched"
         },
         {
@@ -10253,12 +10253,12 @@
       "smartRegiStock": [
         {
           "color": "グリーン",
-          "quantity": 1,
+          "quantity": 2,
           "status": "matched"
         },
         {
           "color": "グレー",
-          "quantity": 3,
+          "quantity": 2,
           "status": "matched"
         },
         {
@@ -10312,7 +10312,7 @@
       "smartRegiStock": [
         {
           "color": "グリーン",
-          "quantity": 2,
+          "quantity": 3,
           "status": "matched"
         },
         {
@@ -10322,7 +10322,7 @@
         },
         {
           "color": "スカイ",
-          "quantity": 2,
+          "quantity": 3,
           "status": "matched"
         }
       ]
@@ -10606,7 +10606,7 @@
         },
         {
           "color": "ブラック",
-          "quantity": 3,
+          "quantity": 2,
           "status": "matched"
         }
       ]
@@ -10739,7 +10739,7 @@
         },
         {
           "color": "ブラック",
-          "quantity": 2,
+          "quantity": 1,
           "status": "matched"
         }
       ]
@@ -10794,7 +10794,7 @@
       "smartRegiStock": [
         {
           "color": "チョコ",
-          "quantity": 2,
+          "quantity": 1,
           "status": "matched"
         },
         {
@@ -10804,7 +10804,7 @@
         },
         {
           "color": "ブラック",
-          "quantity": 1,
+          "quantity": 0,
           "status": "matched"
         }
       ]
@@ -11213,7 +11213,7 @@
         },
         {
           "color": "トープ",
-          "quantity": 1,
+          "quantity": 3,
           "status": "matched"
         }
       ]
@@ -11271,7 +11271,7 @@
         },
         {
           "color": "ダークグリーン",
-          "quantity": 1,
+          "quantity": 2,
           "status": "matched"
         },
         {
@@ -11334,7 +11334,7 @@
       "smartRegiStock": [
         {
           "color": "チョコ",
-          "quantity": 1,
+          "quantity": 3,
           "status": "matched"
         },
         {
@@ -11466,7 +11466,7 @@
         },
         {
           "color": "ダークグリーン",
-          "quantity": 1,
+          "quantity": 0,
           "status": "matched"
         },
         {
@@ -11538,7 +11538,7 @@
         },
         {
           "color": "ネイビー",
-          "quantity": 2,
+          "quantity": 1,
           "status": "matched"
         },
         {
@@ -11715,7 +11715,7 @@
       "smartRegiStock": [
         {
           "color": "オーシャンブルー",
-          "quantity": 2,
+          "quantity": 1,
           "status": "matched"
         },
         {
@@ -11780,7 +11780,7 @@
       "smartRegiStock": [
         {
           "color": "インディゴ",
-          "quantity": 0,
+          "quantity": 1,
           "status": "matched"
         }
       ]
@@ -11895,7 +11895,7 @@
         },
         {
           "color": "カーキ×ネイビー",
-          "quantity": 0,
+          "quantity": 1,
           "status": "matched"
         },
         {
@@ -12106,7 +12106,7 @@
       "smartRegiStock": [
         {
           "color": "キャメル",
-          "quantity": 2,
+          "quantity": 1,
           "status": "matched"
         },
         {
@@ -12176,7 +12176,7 @@
         },
         {
           "color": "ブルー",
-          "quantity": 1,
+          "quantity": 0,
           "status": "matched"
         }
       ]
@@ -12238,12 +12238,12 @@
         },
         {
           "color": "キナリ×オリーブ",
-          "quantity": 0,
+          "quantity": 1,
           "status": "matched"
         },
         {
           "color": "キナリ×赤茶",
-          "quantity": 2,
+          "quantity": 1,
           "status": "matched"
         },
         {
@@ -12391,7 +12391,7 @@
         },
         {
           "color": "ボーダーラベンダー",
-          "quantity": 2,
+          "quantity": 1,
           "status": "matched"
         },
         {
@@ -12478,7 +12478,7 @@
         },
         {
           "color": "ベージュ",
-          "quantity": 2,
+          "quantity": 1,
           "status": "matched"
         },
         {
@@ -12546,7 +12546,7 @@
         },
         {
           "color": "ライトグレー",
-          "quantity": 1,
+          "quantity": 2,
           "status": "matched"
         }
       ]
@@ -12607,7 +12607,7 @@
         },
         {
           "color": "ライトグレー×イエロー",
-          "quantity": 0,
+          "quantity": 1,
           "status": "matched"
         },
         {
@@ -12680,7 +12680,7 @@
         },
         {
           "color": "ブラウン",
-          "quantity": 2,
+          "quantity": 0,
           "status": "matched"
         }
       ]
@@ -12878,7 +12878,7 @@
         },
         {
           "color": "ライトグレー×イエロー",
-          "quantity": 1,
+          "quantity": 0,
           "status": "matched"
         },
         {
@@ -13199,7 +13199,7 @@
       "smartRegiStock": [
         {
           "color": "デニム",
-          "quantity": 2,
+          "quantity": 1,
           "status": "matched"
         }
       ]
@@ -13255,7 +13255,7 @@
       "smartRegiStock": [
         {
           "color": "デニム",
-          "quantity": 4,
+          "quantity": 3,
           "status": "matched"
         }
       ]
@@ -13593,12 +13593,12 @@
         },
         {
           "color": "マスタード",
-          "quantity": 3,
+          "quantity": 2,
           "status": "matched"
         },
         {
           "color": "白",
-          "quantity": 2,
+          "quantity": 1,
           "status": "matched"
         }
       ]
@@ -13716,17 +13716,17 @@
       "smartRegiStock": [
         {
           "color": "アカ",
-          "quantity": 0,
+          "quantity": 2,
           "status": "matched"
         },
         {
           "color": "ネイビー",
-          "quantity": 2,
+          "quantity": 1,
           "status": "matched"
         },
         {
           "color": "マスタード",
-          "quantity": 2,
+          "quantity": 3,
           "status": "matched"
         },
         {
@@ -13788,7 +13788,7 @@
         },
         {
           "color": "オレンジ",
-          "quantity": 0,
+          "quantity": 1,
           "status": "matched"
         },
         {
@@ -13848,7 +13848,7 @@
       "smartRegiStock": [
         {
           "color": "オレンジ",
-          "quantity": 2,
+          "quantity": 0,
           "status": "matched"
         },
         {
@@ -13977,12 +13977,12 @@
       "smartRegiStock": [
         {
           "color": "GOLD",
-          "quantity": 2,
+          "quantity": 1,
           "status": "matched"
         },
         {
           "color": "SILVER",
-          "quantity": 2,
+          "quantity": 1,
           "status": "matched"
         },
         {
@@ -14074,7 +14074,7 @@
         },
         {
           "color": "グリーン",
-          "quantity": 3,
+          "quantity": 2,
           "status": "matched"
         },
         {
@@ -14159,7 +14159,7 @@
         },
         {
           "color": "ダークベージュ×ラベンダー",
-          "quantity": 1,
+          "quantity": 0,
           "status": "matched"
         },
         {
@@ -14333,12 +14333,12 @@
         },
         {
           "color": "ダークベージュ×ラベンダー",
-          "quantity": 0,
+          "quantity": 1,
           "status": "matched"
         },
         {
           "color": "ネイビー×ブルー",
-          "quantity": 0,
+          "quantity": 1,
           "status": "matched"
         },
         {
@@ -14348,7 +14348,7 @@
         },
         {
           "color": "ミックス",
-          "quantity": 0,
+          "quantity": 1,
           "status": "matched"
         },
         {
@@ -14367,7 +14367,7 @@
       "category": "鞄：ミニショルダー・ポーチ",
       "subCategory": "",
       "series": "",
-      "color": "グレー×イエロー|白×オレンジ|スカイ×オレンジ|ダークベージュ×ラベンダー|ネイビー×ブルー|ブラウン×ピンク|ミックス|ライトグレー×ブルー",
+      "color": "グレー×イエロー|白×オレンジ|スカイ×オレンジ|ダークベージュ×ラベンダー|ネイビー×ブルー|ブラウン×ピンク|ミックス|ライトグレー×イエロー|ライトグレー×ブルー",
       "colorGroup": "PURPLE|ORANGE|YELLOW|NAVY|BLUE|GRAY|WHITE|BROWN|BEIGE|OTHER",
       "material": "帆布・織物",
       "size": "W190×H140×D20mm",
@@ -14420,12 +14420,12 @@
         },
         {
           "color": "ダークベージュ×ラベンダー",
-          "quantity": 1,
+          "quantity": 0,
           "status": "matched"
         },
         {
           "color": "ネイビー×ブルー",
-          "quantity": 0,
+          "quantity": 1,
           "status": "matched"
         },
         {
@@ -14435,7 +14435,12 @@
         },
         {
           "color": "ミックス",
-          "quantity": 0,
+          "quantity": 1,
+          "status": "matched"
+        },
+        {
+          "color": "ライトグレー×イエロー",
+          "quantity": 1,
           "status": "matched"
         },
         {
@@ -14490,7 +14495,7 @@
       "smartRegiStock": [
         {
           "color": "デニム",
-          "quantity": 0,
+          "quantity": -1,
           "status": "matched"
         }
       ]
@@ -14598,7 +14603,7 @@
         },
         {
           "color": "エメラルドグリーン",
-          "quantity": 1,
+          "quantity": 0,
           "status": "matched"
         },
         {
@@ -14685,12 +14690,12 @@
         },
         {
           "color": "トープ",
-          "quantity": 0,
+          "quantity": -1,
           "status": "matched"
         },
         {
           "color": "ブラック",
-          "quantity": 0,
+          "quantity": 2,
           "status": "matched"
         }
       ]
@@ -14796,7 +14801,7 @@
       "smartRegiStock": [
         {
           "color": "ブラック",
-          "quantity": 2,
+          "quantity": 4,
           "status": "matched"
         }
       ]
@@ -14846,7 +14851,7 @@
       "smartRegiStock": [
         {
           "color": "ブラック",
-          "quantity": 3,
+          "quantity": 0,
           "status": "matched"
         }
       ]
@@ -14963,12 +14968,12 @@
       "smartRegiStock": [
         {
           "color": "グレー",
-          "quantity": 2,
+          "quantity": 1,
           "status": "matched"
         },
         {
           "color": "ネイビーブルー",
-          "quantity": 2,
+          "quantity": 1,
           "status": "matched"
         },
         {
@@ -15112,7 +15117,7 @@
         },
         {
           "color": "ブラック",
-          "quantity": 1,
+          "quantity": 0,
           "status": "matched"
         }
       ]
@@ -15236,7 +15241,7 @@
       "smartRegiStock": [
         {
           "color": "グレー",
-          "quantity": 2,
+          "quantity": 1,
           "status": "matched"
         },
         {
@@ -15302,12 +15307,12 @@
       "smartRegiStock": [
         {
           "color": "オレンジ",
-          "quantity": 3,
+          "quantity": 4,
           "status": "matched"
         },
         {
           "color": "カーキ",
-          "quantity": 3,
+          "quantity": 0,
           "status": "matched"
         },
         {
@@ -15317,7 +15322,7 @@
         },
         {
           "color": "ラベンダー",
-          "quantity": 3,
+          "quantity": 2,
           "status": "matched"
         }
       ]
@@ -15378,7 +15383,7 @@
         },
         {
           "color": "カーキ",
-          "quantity": 4,
+          "quantity": 3,
           "status": "matched"
         },
         {
@@ -15388,7 +15393,7 @@
         },
         {
           "color": "ラベンダー",
-          "quantity": 4,
+          "quantity": 3,
           "status": "matched"
         }
       ]
@@ -15445,12 +15450,12 @@
       "smartRegiStock": [
         {
           "color": "オレンジ",
-          "quantity": 4,
+          "quantity": 3,
           "status": "matched"
         },
         {
           "color": "カーキ",
-          "quantity": 2,
+          "quantity": 1,
           "status": "matched"
         },
         {
@@ -15511,12 +15516,12 @@
       "smartRegiStock": [
         {
           "color": "カーキ",
-          "quantity": 1,
+          "quantity": 0,
           "status": "matched"
         },
         {
           "color": "ブラック",
-          "quantity": 1,
+          "quantity": 2,
           "status": "matched"
         }
       ]
@@ -15581,7 +15586,7 @@
         },
         {
           "color": "ブラック",
-          "quantity": 2,
+          "quantity": 1,
           "status": "matched"
         }
       ]
@@ -15642,7 +15647,7 @@
         },
         {
           "color": "ブラック",
-          "quantity": 6,
+          "quantity": 5,
           "status": "matched"
         }
       ]
@@ -15864,7 +15869,7 @@
       "smartRegiStock": [
         {
           "color": "ブラック×イエロー",
-          "quantity": 3,
+          "quantity": 1,
           "status": "matched"
         }
       ]
@@ -15974,7 +15979,7 @@
       "smartRegiStock": [
         {
           "color": "ネイビー",
-          "quantity": 6,
+          "quantity": 5,
           "status": "matched"
         }
       ]
@@ -16315,7 +16320,7 @@
       "smartRegiStock": [
         {
           "color": "トープ",
-          "quantity": 12,
+          "quantity": 10,
           "status": "matched"
         },
         {
@@ -16570,7 +16575,7 @@
         },
         {
           "color": "ディープブルー",
-          "quantity": 2,
+          "quantity": 1,
           "status": "matched"
         }
       ]
@@ -16770,7 +16775,7 @@
       "smartRegiStock": [
         {
           "color": "ブラック／スカイ",
-          "quantity": 2,
+          "quantity": 1,
           "status": "matched"
         },
         {
@@ -16780,7 +16785,7 @@
         },
         {
           "color": "ブラック／ブラック",
-          "quantity": 2,
+          "quantity": 1,
           "status": "matched"
         },
         {
@@ -16869,7 +16874,7 @@
         },
         {
           "color": "OFFWHITE",
-          "quantity": 1,
+          "quantity": 0,
           "status": "matched"
         },
         {
@@ -16889,7 +16894,7 @@
         },
         {
           "color": "YELLOW",
-          "quantity": 1,
+          "quantity": 2,
           "status": "matched"
         },
         {
@@ -16980,7 +16985,7 @@
         },
         {
           "color": "NAVY/YELLOW",
-          "quantity": 0,
+          "quantity": 1,
           "status": "matched"
         },
         {
@@ -17068,7 +17073,7 @@
       "smartRegiStock": [
         {
           "color": "BLACK",
-          "quantity": 1,
+          "quantity": 0,
           "status": "matched"
         },
         {
@@ -17171,12 +17176,12 @@
       "smartRegiStock": [
         {
           "color": "BLACK",
-          "quantity": 1,
+          "quantity": 2,
           "status": "matched"
         },
         {
           "color": "BROWN",
-          "quantity": 1,
+          "quantity": 2,
           "status": "matched"
         },
         {
@@ -17196,7 +17201,7 @@
         },
         {
           "color": "NAVY/YELLOW",
-          "quantity": 1,
+          "quantity": 2,
           "status": "matched"
         },
         {
@@ -17236,7 +17241,7 @@
         },
         {
           "color": "MINT",
-          "quantity": 4,
+          "quantity": 2,
           "status": "matched"
         }
       ]
@@ -17429,7 +17434,7 @@
         },
         {
           "color": "NAVY/SKY",
-          "quantity": 1,
+          "quantity": 2,
           "status": "matched"
         },
         {
@@ -17536,7 +17541,7 @@
         },
         {
           "color": "ORANGE",
-          "quantity": 1,
+          "quantity": 0,
           "status": "matched"
         },
         {
@@ -18024,7 +18029,7 @@
         },
         {
           "color": "サックスブルー",
-          "quantity": 1,
+          "quantity": 2,
           "status": "matched"
         },
         {
@@ -18039,7 +18044,7 @@
         },
         {
           "color": "ネイビー",
-          "quantity": 1,
+          "quantity": 2,
           "status": "matched"
         },
         {
@@ -18049,7 +18054,7 @@
         },
         {
           "color": "ハニー",
-          "quantity": 1,
+          "quantity": 2,
           "status": "matched"
         },
         {
@@ -18064,7 +18069,7 @@
         },
         {
           "color": "ホワイト",
-          "quantity": 1,
+          "quantity": 2,
           "status": "matched"
         },
         {
@@ -18146,7 +18151,7 @@
         },
         {
           "color": "オレンジ",
-          "quantity": 0,
+          "quantity": 2,
           "status": "matched"
         },
         {
@@ -18166,7 +18171,7 @@
         },
         {
           "color": "サックスブルー",
-          "quantity": 1,
+          "quantity": 2,
           "status": "matched"
         },
         {
@@ -18191,17 +18196,17 @@
         },
         {
           "color": "ハニー",
-          "quantity": 1,
-          "status": "matched"
-        },
-        {
-          "color": "ピンク",
           "quantity": 2,
           "status": "matched"
         },
         {
-          "color": "ブルー",
+          "color": "ピンク",
           "quantity": 1,
+          "status": "matched"
+        },
+        {
+          "color": "ブルー",
+          "quantity": 2,
           "status": "matched"
         },
         {
@@ -18216,7 +18221,7 @@
         },
         {
           "color": "モカ",
-          "quantity": 2,
+          "quantity": 1,
           "status": "matched"
         },
         {
@@ -18226,7 +18231,7 @@
         },
         {
           "color": "ワイン",
-          "quantity": 2,
+          "quantity": 1,
           "status": "matched"
         }
       ]
@@ -18283,17 +18288,17 @@
         },
         {
           "color": "エボニー",
-          "quantity": 3,
+          "quantity": 2,
           "status": "matched"
         },
         {
           "color": "オレンジ",
-          "quantity": 1,
+          "quantity": 3,
           "status": "matched"
         },
         {
           "color": "キャメル",
-          "quantity": 1,
+          "quantity": 2,
           "status": "matched"
         },
         {
@@ -18308,7 +18313,7 @@
         },
         {
           "color": "サックスブルー",
-          "quantity": 1,
+          "quantity": 2,
           "status": "matched"
         },
         {
@@ -18343,7 +18348,7 @@
         },
         {
           "color": "ブルー",
-          "quantity": 1,
+          "quantity": 2,
           "status": "matched"
         },
         {
@@ -18425,7 +18430,7 @@
         },
         {
           "color": "エボニー",
-          "quantity": 1,
+          "quantity": 2,
           "status": "matched"
         },
         {
@@ -18480,7 +18485,7 @@
         },
         {
           "color": "ピンク",
-          "quantity": 1,
+          "quantity": 2,
           "status": "matched"
         },
         {
@@ -18572,7 +18577,7 @@
         },
         {
           "color": "オレンジ",
-          "quantity": 0,
+          "quantity": 1,
           "status": "matched"
         },
         {
@@ -18632,7 +18637,7 @@
         },
         {
           "color": "ホワイト",
-          "quantity": 0,
+          "quantity": 1,
           "status": "matched"
         },
         {
@@ -18714,7 +18719,7 @@
         },
         {
           "color": "グリーン",
-          "quantity": 1,
+          "quantity": 2,
           "status": "matched"
         },
         {
@@ -19018,7 +19023,7 @@
         },
         {
           "color": "レッド",
-          "quantity": 1,
+          "quantity": 0,
           "status": "matched"
         },
         {
@@ -19220,7 +19225,7 @@
         },
         {
           "color": "NAVY",
-          "quantity": 3,
+          "quantity": 2,
           "status": "matched"
         },
         {
@@ -19276,17 +19281,17 @@
       "smartRegiStock": [
         {
           "color": "BLACK",
-          "quantity": 2,
+          "quantity": 4,
           "status": "matched"
         },
         {
           "color": "NAVY",
-          "quantity": 3,
+          "quantity": 1,
           "status": "matched"
         },
         {
           "color": "TAUPE",
-          "quantity": 3,
+          "quantity": 2,
           "status": "matched"
         }
       ]
@@ -19717,7 +19722,7 @@
         },
         {
           "color": "カーキ",
-          "quantity": 2,
+          "quantity": 3,
           "status": "matched"
         },
         {
@@ -19727,12 +19732,12 @@
         },
         {
           "color": "ネイビー",
-          "quantity": 3,
+          "quantity": 2,
           "status": "matched"
         },
         {
           "color": "ブラック",
-          "quantity": 2,
+          "quantity": 3,
           "status": "matched"
         }
       ]
@@ -19853,7 +19858,7 @@
         },
         {
           "color": "キャメル",
-          "quantity": 1,
+          "quantity": 2,
           "status": "matched"
         },
         {
@@ -20037,7 +20042,7 @@
         },
         {
           "color": "ボルドー",
-          "quantity": 1,
+          "quantity": 0,
           "status": "matched"
         }
       ]
@@ -20398,7 +20403,7 @@
       "smartRegiStock": [
         {
           "color": "アソート",
-          "quantity": 19,
+          "quantity": 21,
           "status": "matched"
         }
       ]
@@ -20450,7 +20455,7 @@
       "smartRegiStock": [
         {
           "color": "アソート",
-          "quantity": 4,
+          "quantity": 3,
           "status": "matched"
         }
       ]
@@ -20501,7 +20506,7 @@
       "smartRegiStock": [
         {
           "color": "アソート",
-          "quantity": 6,
+          "quantity": 10,
           "status": "matched"
         }
       ]
@@ -20603,7 +20608,7 @@
       "smartRegiStock": [
         {
           "color": "アソート",
-          "quantity": 6,
+          "quantity": 14,
           "status": "matched"
         }
       ]
@@ -20654,7 +20659,7 @@
       "smartRegiStock": [
         {
           "color": "アソート",
-          "quantity": 10,
+          "quantity": 13,
           "status": "matched"
         }
       ]
@@ -20757,7 +20762,7 @@
       "smartRegiStock": [
         {
           "color": "アソート",
-          "quantity": 14,
+          "quantity": 15,
           "status": "matched"
         }
       ]
@@ -21216,7 +21221,7 @@
       "smartRegiStock": [
         {
           "color": "ブラック",
-          "quantity": 3,
+          "quantity": 2,
           "status": "matched"
         }
       ]
@@ -21378,7 +21383,7 @@
       "smartRegiStock": [
         {
           "color": "ブラック",
-          "quantity": 1,
+          "quantity": 2,
           "status": "matched"
         }
       ]
@@ -21788,7 +21793,7 @@
         },
         {
           "color": "ブルー",
-          "quantity": 0,
+          "quantity": 1,
           "status": "matched"
         },
         {
@@ -21813,7 +21818,7 @@
       "size": "",
       "weight": "",
       "title": "",
-      "image": "https://shop.artisan-atelier.net/images/whats_toyookakaban.png",
+      "image": "",
       "url": "",
       "tags": [
         "合成皮革",
@@ -21837,7 +21842,7 @@
       "spec4": "-",
       "spec5": "-",
       "care": "-",
-      "note1": "9月下旬入荷予定 (6/26)",
+      "note1": "-",
       "note2": "-",
       "recommended": "",
       "isNew": "",
@@ -21867,7 +21872,7 @@
     {
       "maker": "ARTPHERE",
       "code": "FW07-101",
-      "name": "Square Ⅱ ダレスリュック",
+      "name": "Square Ⅱ ダレスバックパック",
       "price": 49500,
       "brand": "ARTPHERE",
       "category": "鞄：リュック・デイパック",
@@ -21876,11 +21881,11 @@
       "color": "ブラック",
       "colorGroup": "BLACK",
       "material": "合成繊維",
-      "size": "",
-      "weight": "",
-      "title": "",
-      "image": "https://shop.artisan-atelier.net/images/whats_toyookakaban.png",
-      "url": "",
+      "size": "W300×H430×D140mm",
+      "weight": "約1150g",
+      "title": "ダレスの品格と、バックパックの機能性を。",
+      "image": "https://artisan.itembox.cloud/product/015/000000001576/000000001576-01.jpg?size=l&w=ODAw&t=20261013162210",
+      "url": "https://shop.artisan-atelier.net/c/bag/toyooka_kaban/FW07-101",
       "tags": [
         "ナイロン",
         "軽量",
@@ -21932,11 +21937,11 @@
       "color": "ブラック",
       "colorGroup": "BLACK",
       "material": "合成繊維",
-      "size": "",
-      "weight": "",
-      "title": "",
-      "image": "https://shop.artisan-atelier.net/images/whats_toyookakaban.png",
-      "url": "",
+      "size": "W340×H340×D150mm",
+      "weight": "約840g",
+      "title": "上質感のあるマットな黒。収納性・機能性を備えた肩掛けトート。",
+      "image": "https://artisan.itembox.cloud/product/015/000000001582/000000001582-06.jpg?size=l&w=ODAw&t=20261028090031",
+      "url": "https://shop.artisan-atelier.net/c/bag/toyooka_kaban/FW07-102",
       "tags": [
         "ナイロン",
         "軽量",
@@ -21971,7 +21976,7 @@
       "smartRegiStock": [
         {
           "color": "ブラック",
-          "quantity": 2,
+          "quantity": 3,
           "status": "matched"
         }
       ]
@@ -22092,7 +22097,7 @@
       "smartRegiStock": [
         {
           "color": "カーキ",
-          "quantity": 1,
+          "quantity": 2,
           "status": "matched"
         },
         {
@@ -22115,7 +22120,7 @@
     {
       "maker": "ARTPHERE",
       "code": "FW08-101",
-      "name": "Cavallo Ⅲ ダレスリュック",
+      "name": "Cavallo Ⅲ ダレスバックパック",
       "price": 93500,
       "brand": "ARTPHERE",
       "category": "鞄：ダレス",
@@ -22124,11 +22129,11 @@
       "color": "トープ|ブラウン|ブラック",
       "colorGroup": "BLACK|BROWN|BEIGE",
       "material": "天然皮革・本革",
-      "size": "",
-      "weight": "",
-      "title": "",
-      "image": "https://shop.artisan-atelier.net/images/whats_toyookakaban.png",
-      "url": "",
+      "size": "W330×H360×D130mm",
+      "weight": "約1170g",
+      "title": "美しい曲線と堅牢な構造が生む、新しいダレススタイル。",
+      "image": "https://artisan.itembox.cloud/product/015/000000001577/000000001577-07.jpg?size=l&w=ODAw&t=20261016191749",
+      "url": "https://shop.artisan-atelier.net/c/bag/toyooka_kaban/FW08-101",
       "tags": [
         "レザー",
         "ボトル収納",
@@ -22189,11 +22194,11 @@
       "color": "トープ|ブラウン|ブラック",
       "colorGroup": "BLACK|BROWN|BEIGE",
       "material": "天然皮革・本革",
-      "size": "",
-      "weight": "",
-      "title": "",
-      "image": "https://shop.artisan-atelier.net/images/whats_toyookakaban.png",
-      "url": "",
+      "size": "W300×H190×D130mm",
+      "weight": "約680g",
+      "title": "ダレスの品格を日常使いのショルダーに。クラシカルな存在感が、コーデを引き締める。",
+      "image": "https://artisan.itembox.cloud/product/015/000000001578/000000001578-06.jpg?size=l&w=ODAw&t=20261024180729",
+      "url": "https://shop.artisan-atelier.net/c/bag/toyooka_kaban/FW08-102",
       "tags": [
         "レザー",
         "ボトル収納",
@@ -22252,11 +22257,11 @@
       "color": "トープ|ブラウン|ブラック",
       "colorGroup": "BLACK|BROWN|BEIGE",
       "material": "天然皮革・本革",
-      "size": "",
-      "weight": "",
-      "title": "",
-      "image": "https://shop.artisan-atelier.net/images/whats_toyookakaban.png",
-      "url": "",
+      "size": "W280×H150×D80mm",
+      "weight": "約400g",
+      "title": "滑らかで、質感豊かな上質の革。長く愛用したい、小さなダレスバッグ。",
+      "image": "https://artisan.itembox.cloud/product/015/000000001579/000000001579-05.jpg?size=l&w=ODAw&t=20261102142609",
+      "url": "https://shop.artisan-atelier.net/c/bag/toyooka_kaban/FW08-103",
       "tags": [
         "レザー",
         "ボトル収納"
@@ -22387,8 +22392,8 @@
       "category": "鞄：ボストン",
       "subCategory": "",
       "series": "",
-      "color": "アイボリー|グレージュ|スカイブルー|ネイビー|ピンクベージュ|ブラック",
-      "colorGroup": "PINK|NAVY|BLUE|GRAY|WHITE|BLACK|BEIGE",
+      "color": "アイボリー|グレージュ|ブラック",
+      "colorGroup": "GRAY|WHITE|BLACK|BEIGE",
       "material": "天然皮革・本革",
       "size": "W280×H155×D120mm",
       "weight": "約480g",
@@ -22414,42 +22419,27 @@
       "note1": "廃番在庫なし (6/26)",
       "note2": "-",
       "recommended": "13",
-      "isNew": "",
+      "isNew": "2026/11/22",
       "popular": "",
       "maleRecommended": "",
       "femaleRecommended": "",
-      "published": false,
-      "stock": "廃番",
+      "published": true,
+      "stock": "在庫あり",
       "smartRegiStock": [
         {
           "color": "アイボリー",
-          "quantity": null,
-          "status": "unavailable"
+          "quantity": 3,
+          "status": "matched"
         },
         {
           "color": "グレージュ",
-          "quantity": null,
-          "status": "unavailable"
-        },
-        {
-          "color": "スカイブルー",
-          "quantity": null,
-          "status": "unavailable"
-        },
-        {
-          "color": "ネイビー",
-          "quantity": null,
-          "status": "unavailable"
-        },
-        {
-          "color": "ピンクベージュ",
-          "quantity": null,
-          "status": "unavailable"
+          "quantity": 3,
+          "status": "matched"
         },
         {
           "color": "ブラック",
-          "quantity": null,
-          "status": "unavailable"
+          "quantity": 3,
+          "status": "matched"
         }
       ]
     },
@@ -22505,7 +22495,7 @@
         },
         {
           "color": "グリーン",
-          "quantity": 12,
+          "quantity": 11,
           "status": "matched"
         },
         {
@@ -22566,7 +22556,7 @@
       "smartRegiStock": [
         {
           "color": "イエロー",
-          "quantity": 1,
+          "quantity": 0,
           "status": "matched"
         },
         {
@@ -22649,12 +22639,12 @@
         },
         {
           "color": "グレージュ",
-          "quantity": 0,
+          "quantity": 4,
           "status": "matched"
         },
         {
           "color": "ピンク",
-          "quantity": 0,
+          "quantity": 4,
           "status": "matched"
         },
         {
@@ -22664,12 +22654,12 @@
         },
         {
           "color": "ブルー",
-          "quantity": 2,
+          "quantity": 3,
           "status": "matched"
         },
         {
           "color": "ラベンダー",
-          "quantity": 0,
+          "quantity": 3,
           "status": "matched"
         }
       ]
@@ -22717,7 +22707,7 @@
       "smartRegiStock": [
         {
           "color": "アイボリー",
-          "quantity": 1,
+          "quantity": 0,
           "status": "matched"
         },
         {
@@ -22742,12 +22732,12 @@
         },
         {
           "color": "ピンク",
-          "quantity": 2,
+          "quantity": 0,
           "status": "matched"
         },
         {
           "color": "ブラック",
-          "quantity": 2,
+          "quantity": 0,
           "status": "matched"
         },
         {
@@ -22757,7 +22747,7 @@
         },
         {
           "color": "ラベンダー",
-          "quantity": 3,
+          "quantity": 0,
           "status": "matched"
         }
       ]
@@ -22810,7 +22800,7 @@
         },
         {
           "color": "イエロー×トープ",
-          "quantity": 0,
+          "quantity": 2,
           "status": "matched"
         },
         {
@@ -22825,7 +22815,7 @@
         },
         {
           "color": "グレージュ×ピンク",
-          "quantity": 4,
+          "quantity": 3,
           "status": "matched"
         },
         {
@@ -22913,7 +22903,7 @@
         },
         {
           "color": "グレージュ×イエロー",
-          "quantity": 0,
+          "quantity": 2,
           "status": "matched"
         },
         {
@@ -22923,12 +22913,12 @@
         },
         {
           "color": "トープ×ブルー",
-          "quantity": 0,
+          "quantity": 2,
           "status": "matched"
         },
         {
           "color": "ネイビー×オレンジ",
-          "quantity": 0,
+          "quantity": 2,
           "status": "matched"
         }
       ]
@@ -22976,22 +22966,22 @@
       "smartRegiStock": [
         {
           "color": "アイスグレー×キャメル",
-          "quantity": 1,
+          "quantity": 4,
           "status": "matched"
         },
         {
           "color": "イエロー×トープ",
-          "quantity": 4,
+          "quantity": 2,
           "status": "matched"
         },
         {
           "color": "グレージュ×イエロー",
-          "quantity": 4,
+          "quantity": 3,
           "status": "matched"
         },
         {
           "color": "グレージュ×ピンク",
-          "quantity": 4,
+          "quantity": 2,
           "status": "matched"
         },
         {
@@ -23059,7 +23049,7 @@
       "smartRegiStock": [
         {
           "color": "オールドブルー",
-          "quantity": 1,
+          "quantity": 2,
           "status": "matched"
         },
         {
@@ -23130,7 +23120,7 @@
       "smartRegiStock": [
         {
           "color": "オールドブルー",
-          "quantity": 1,
+          "quantity": 0,
           "status": "matched"
         },
         {
@@ -23140,7 +23130,7 @@
         },
         {
           "color": "グレージュ",
-          "quantity": 1,
+          "quantity": 2,
           "status": "matched"
         },
         {
@@ -23150,7 +23140,7 @@
         },
         {
           "color": "レッド",
-          "quantity": 1,
+          "quantity": 2,
           "status": "matched"
         }
       ]
@@ -23204,17 +23194,17 @@
       "smartRegiStock": [
         {
           "color": "オールドブルー",
-          "quantity": 0,
+          "quantity": 2,
           "status": "matched"
         },
         {
           "color": "キャロット",
-          "quantity": 1,
+          "quantity": 2,
           "status": "matched"
         },
         {
           "color": "グレージュ",
-          "quantity": 2,
+          "quantity": 1,
           "status": "matched"
         },
         {
@@ -23224,7 +23214,7 @@
         },
         {
           "color": "レッド",
-          "quantity": 1,
+          "quantity": 3,
           "status": "matched"
         }
       ]
@@ -23327,12 +23317,12 @@
       "smartRegiStock": [
         {
           "color": "オーシャンブルー",
-          "quantity": 1,
+          "quantity": 2,
           "status": "matched"
         },
         {
           "color": "ディープブルー",
-          "quantity": 0,
+          "quantity": 2,
           "status": "matched"
         }
       ]
@@ -23386,7 +23376,7 @@
       "smartRegiStock": [
         {
           "color": "オーシャンブルー",
-          "quantity": 2,
+          "quantity": 1,
           "status": "matched"
         },
         {
@@ -23781,7 +23771,7 @@
       "smartRegiStock": [
         {
           "color": "ブラウン",
-          "quantity": 2,
+          "quantity": 3,
           "status": "matched"
         },
         {
@@ -23837,12 +23827,12 @@
       "smartRegiStock": [
         {
           "color": "ブラウン",
-          "quantity": 0,
+          "quantity": 2,
           "status": "matched"
         },
         {
           "color": "ブラック",
-          "quantity": 0,
+          "quantity": 2,
           "status": "matched"
         }
       ]
@@ -24015,12 +24005,12 @@
       "smartRegiStock": [
         {
           "color": "ブラウン",
-          "quantity": 2,
+          "quantity": 1,
           "status": "matched"
         },
         {
           "color": "ブラック",
-          "quantity": 2,
+          "quantity": 1,
           "status": "matched"
         }
       ]
@@ -24245,7 +24235,7 @@
         },
         {
           "color": "ウォームベージュ",
-          "quantity": 3,
+          "quantity": 1,
           "status": "matched"
         },
         {
@@ -24527,7 +24517,7 @@
         },
         {
           "color": "ウォームベージュ",
-          "quantity": 1,
+          "quantity": 2,
           "status": "matched"
         },
         {
@@ -24542,7 +24532,7 @@
         },
         {
           "color": "チャコールグレー",
-          "quantity": 1,
+          "quantity": 2,
           "status": "matched"
         },
         {
@@ -24552,7 +24542,7 @@
         },
         {
           "color": "ピスタチオ",
-          "quantity": 1,
+          "quantity": 2,
           "status": "matched"
         },
         {
@@ -24836,7 +24826,7 @@
         },
         {
           "color": "ピンク",
-          "quantity": 1,
+          "quantity": 0,
           "status": "matched"
         },
         {
@@ -25091,12 +25081,12 @@
       "smartRegiStock": [
         {
           "color": "イエロー",
-          "quantity": 3,
+          "quantity": 1,
           "status": "matched"
         },
         {
           "color": "ウォームベージュ",
-          "quantity": 3,
+          "quantity": 2,
           "status": "matched"
         },
         {
@@ -25116,7 +25106,7 @@
         },
         {
           "color": "テラコッタ",
-          "quantity": 0,
+          "quantity": 2,
           "status": "matched"
         },
         {
@@ -25131,7 +25121,7 @@
         },
         {
           "color": "ブルー",
-          "quantity": 3,
+          "quantity": 2,
           "status": "matched"
         },
         {
@@ -25363,7 +25353,7 @@
         },
         {
           "color": "ピンク",
-          "quantity": 2,
+          "quantity": 1,
           "status": "matched"
         },
         {
@@ -25499,7 +25489,7 @@
         },
         {
           "color": "テラコッタ",
-          "quantity": 1,
+          "quantity": 3,
           "status": "matched"
         },
         {
@@ -25519,7 +25509,7 @@
         },
         {
           "color": "ペールグリーン",
-          "quantity": 1,
+          "quantity": 2,
           "status": "matched"
         }
       ]
@@ -25763,7 +25753,7 @@
         },
         {
           "color": "ウォームベージュ",
-          "quantity": 1,
+          "quantity": 2,
           "status": "matched"
         },
         {
@@ -25783,7 +25773,7 @@
         },
         {
           "color": "テラコッタ",
-          "quantity": 1,
+          "quantity": 2,
           "status": "matched"
         },
         {
@@ -25793,7 +25783,7 @@
         },
         {
           "color": "ピンク",
-          "quantity": 1,
+          "quantity": 2,
           "status": "matched"
         },
         {
@@ -25803,7 +25793,7 @@
         },
         {
           "color": "ペールグリーン",
-          "quantity": 2,
+          "quantity": 3,
           "status": "matched"
         }
       ]
@@ -25856,7 +25846,7 @@
         },
         {
           "color": "ウォームベージュ",
-          "quantity": 0,
+          "quantity": 1,
           "status": "matched"
         },
         {
@@ -25876,7 +25866,7 @@
         },
         {
           "color": "テラコッタ",
-          "quantity": 2,
+          "quantity": 1,
           "status": "matched"
         },
         {
@@ -25896,7 +25886,7 @@
         },
         {
           "color": "ペールグリーン",
-          "quantity": 2,
+          "quantity": 3,
           "status": "matched"
         }
       ]
@@ -26097,7 +26087,7 @@
       "subCategory": "",
       "series": "",
       "color": "sumi（墨色）|zouge（象牙色）",
-      "colorGroup": "WHITE",
+      "colorGroup": "WHITE|BLACK",
       "material": "天然皮革・本革",
       "size": "W360×H285×D150mm",
       "weight": "約1030g",
@@ -26155,7 +26145,7 @@
       "subCategory": "",
       "series": "",
       "color": "sumi（墨色）|zouge（象牙色）",
-      "colorGroup": "WHITE",
+      "colorGroup": "WHITE|BLACK",
       "material": "天然皮革・本革",
       "size": "W240×H220×D160mm",
       "weight": "約480g",
@@ -26191,7 +26181,7 @@
       "smartRegiStock": [
         {
           "color": "sumi（墨色）",
-          "quantity": 2,
+          "quantity": 3,
           "status": "matched"
         },
         {
@@ -26211,7 +26201,7 @@
       "subCategory": "",
       "series": "",
       "color": "sumi（墨色）|zouge（象牙色）",
-      "colorGroup": "WHITE",
+      "colorGroup": "WHITE|BLACK",
       "material": "天然皮革・本革",
       "size": "W250×H355×D80mm",
       "weight": "約600g",
@@ -26269,7 +26259,7 @@
       "subCategory": "",
       "series": "",
       "color": "sumi（墨色）|zouge（象牙色）",
-      "colorGroup": "WHITE",
+      "colorGroup": "WHITE|BLACK",
       "material": "天然皮革・本革",
       "size": "W170×H230×D80mm",
       "weight": "約350g",
@@ -26305,12 +26295,12 @@
       "smartRegiStock": [
         {
           "color": "sumi（墨色）",
-          "quantity": 1,
+          "quantity": 2,
           "status": "matched"
         },
         {
           "color": "zouge（象牙色）",
-          "quantity": 3,
+          "quantity": 2,
           "status": "matched"
         }
       ]
@@ -26325,7 +26315,7 @@
       "subCategory": "",
       "series": "",
       "color": "sumi（墨色）|zouge（象牙色）",
-      "colorGroup": "WHITE",
+      "colorGroup": "WHITE|BLACK",
       "material": "天然皮革・本革",
       "size": "W140×H135×D80mm",
       "weight": "約280g",
@@ -26365,7 +26355,482 @@
         },
         {
           "color": "zouge（象牙色）",
+          "quantity": 2,
+          "status": "matched"
+        }
+      ]
+    },
+    {
+      "maker": "コニー株式会社",
+      "code": "CITK-040",
+      "name": "itten-itten Neru TALL TOTE",
+      "price": 44000,
+      "brand": "itten-itten",
+      "category": "鞄：トート",
+      "subCategory": "",
+      "series": "",
+      "color": "sumi（墨色）|zouge（象牙色）",
+      "colorGroup": "WHITE|BLACK",
+      "material": "天然皮革・本革",
+      "size": "W305×H345×D100mm",
+      "weight": "約850g",
+      "title": "A4サイズがまっすぐ収まる無駄のないシンプル縦型トート。",
+      "image": "https://artisan.itembox.cloud/product/015/000000001580/000000001580-07.jpg?size=l&w=ODAw&t=20261102142713",
+      "url": "https://shop.artisan-atelier.net/c/bag/toyooka_kaban/CITK-040",
+      "tags": [
+        "レザー",
+        "ボトル収納",
+        "タブレット収納",
+        "13-14インチPC収納",
+        "A4収納"
+      ],
+      "usageTags": [
+        "レディース",
+        "カジュアル",
+        "旅行",
+        "街歩き"
+      ],
+      "spec1": "-",
+      "spec2": "-",
+      "spec3": "-",
+      "spec4": "-",
+      "spec5": "-",
+      "care": "-",
+      "note1": "-",
+      "note2": "-",
+      "recommended": "",
+      "isNew": "2026/11/1",
+      "popular": "",
+      "maleRecommended": "",
+      "femaleRecommended": "",
+      "published": true,
+      "stock": "在庫あり",
+      "smartRegiStock": [
+        {
+          "color": "sumi（墨色）",
+          "quantity": 0,
+          "status": "matched"
+        },
+        {
+          "color": "zouge（象牙色）",
+          "quantity": 0,
+          "status": "matched"
+        }
+      ]
+    },
+    {
+      "maker": "コニー株式会社",
+      "code": "CITK-041",
+      "name": "itten-itten Neru WIDE BOSTON BAG",
+      "price": 39600,
+      "brand": "itten-itten",
+      "category": "鞄：ボストン",
+      "subCategory": "",
+      "series": "",
+      "color": "sumi（墨色）|zouge（象牙色）",
+      "colorGroup": "WHITE|BLACK",
+      "material": "天然皮革・本革",
+      "size": "W380×H185×D105mm",
+      "weight": "約550g",
+      "title": "取り出しスムーズでスマートに決まる最旬ボストン。",
+      "image": "https://artisan.itembox.cloud/product/015/000000001581/000000001581-06.jpg?size=l&w=ODAw&t=20261102143007",
+      "url": "https://shop.artisan-atelier.net/c/bag/toyooka_kaban/CITK-041",
+      "tags": [
+        "レザー",
+        "ボトル収納",
+        "タブレット収納"
+      ],
+      "usageTags": [
+        "レディース",
+        "カジュアル",
+        "旅行",
+        "街歩き"
+      ],
+      "spec1": "-",
+      "spec2": "-",
+      "spec3": "-",
+      "spec4": "-",
+      "spec5": "-",
+      "care": "-",
+      "note1": "-",
+      "note2": "-",
+      "recommended": "",
+      "isNew": "2026/11/1",
+      "popular": "",
+      "maleRecommended": "",
+      "femaleRecommended": "",
+      "published": true,
+      "stock": "在庫あり",
+      "smartRegiStock": [
+        {
+          "color": "sumi（墨色）",
           "quantity": 1,
+          "status": "matched"
+        },
+        {
+          "color": "zouge（象牙色）",
+          "quantity": 2,
+          "status": "matched"
+        }
+      ]
+    },
+    {
+      "maker": "コニー株式会社",
+      "code": "CITK-042",
+      "name": "itten-itten Neru MINI BOSTON BAG",
+      "price": 33000,
+      "brand": "itten-itten",
+      "category": "鞄：ボストン",
+      "subCategory": "",
+      "series": "",
+      "color": "sumi（墨色）|zouge（象牙色）",
+      "colorGroup": "WHITE|BLACK",
+      "material": "天然皮革・本革",
+      "size": "W290×H165×D120mm",
+      "weight": "約410g",
+      "title": "ちょっとした外出から、フォーマルな場面まで活躍するレザーのふんわり軽やかミニボストン。",
+      "image": "https://artisan.itembox.cloud/product/015/000000001583/000000001583-07.jpg?size=l&w=ODAw&t=20261102143207",
+      "url": "https://shop.artisan-atelier.net/c/bag/toyooka_kaban/CITK-042",
+      "tags": [
+        "レザー",
+        "ボトル収納",
+        "タブレット収納"
+      ],
+      "usageTags": [
+        "レディース",
+        "カジュアル",
+        "旅行",
+        "街歩き"
+      ],
+      "spec1": "-",
+      "spec2": "-",
+      "spec3": "-",
+      "spec4": "-",
+      "spec5": "-",
+      "care": "-",
+      "note1": "-",
+      "note2": "-",
+      "recommended": "",
+      "isNew": "2026/11/1",
+      "popular": "",
+      "maleRecommended": "",
+      "femaleRecommended": "",
+      "published": true,
+      "stock": "在庫あり",
+      "smartRegiStock": [
+        {
+          "color": "sumi（墨色）",
+          "quantity": 3,
+          "status": "matched"
+        },
+        {
+          "color": "zouge（象牙色）",
+          "quantity": 3,
+          "status": "matched"
+        }
+      ]
+    },
+    {
+      "maker": "コニー株式会社",
+      "code": "CITK-043",
+      "name": "itten-itten Neru FLAP BACKPACK",
+      "price": 59400,
+      "brand": "itten-itten",
+      "category": "鞄：リュック・デイパック",
+      "subCategory": "",
+      "series": "",
+      "color": "sumi（墨色）|zouge（象牙色）",
+      "colorGroup": "WHITE|BLACK",
+      "material": "天然皮革・本革",
+      "size": "W340×H405×D160mm",
+      "weight": "約1140g",
+      "title": "ふわりと背負う。大人の上質レザーディパック。",
+      "image": "https://artisan.itembox.cloud/product/015/000000001585/000000001585-06.jpg?size=l&w=ODAw&t=20261102143317",
+      "url": "https://shop.artisan-atelier.net/c/bag/toyooka_kaban/CITK-043",
+      "tags": [
+        "レザー",
+        "ボトル収納",
+        "タブレット収納",
+        "13-14インチPC収納",
+        "A4収納"
+      ],
+      "usageTags": [
+        "レディース",
+        "カジュアル",
+        "旅行",
+        "街歩き"
+      ],
+      "spec1": "-",
+      "spec2": "-",
+      "spec3": "-",
+      "spec4": "-",
+      "spec5": "-",
+      "care": "-",
+      "note1": "-",
+      "note2": "-",
+      "recommended": "",
+      "isNew": "2026/11/1",
+      "popular": "",
+      "maleRecommended": "",
+      "femaleRecommended": "",
+      "published": true,
+      "stock": "在庫あり",
+      "smartRegiStock": [
+        {
+          "color": "sumi（墨色）",
+          "quantity": 2,
+          "status": "matched"
+        },
+        {
+          "color": "zouge（象牙色）",
+          "quantity": 2,
+          "status": "matched"
+        }
+      ]
+    },
+    {
+      "maker": "コニー株式会社",
+      "code": "CITK-044",
+      "name": "itten-itten Neru PUFFY HANDEL BAG",
+      "price": 38500,
+      "brand": "itten-itten",
+      "category": "鞄：トート",
+      "subCategory": "",
+      "series": "",
+      "color": "sumi（墨色）|zouge（象牙色）",
+      "colorGroup": "WHITE|BLACK",
+      "material": "天然皮革・本革",
+      "size": "W280×H145×D115mm",
+      "weight": "約440g",
+      "title": "本革の品格にふっくらやわらかな遊び心を持たせたきちんと決まるハンドバッグ。",
+      "image": "https://artisan.itembox.cloud/product/015/000000001584/000000001584-07.jpg?size=l&w=ODAw&t=20261102143415",
+      "url": "https://shop.artisan-atelier.net/c/bag/toyooka_kaban/CITK-044",
+      "tags": [
+        "レザー",
+        "ボトル収納",
+        "タブレット収納"
+      ],
+      "usageTags": [
+        "レディース",
+        "カジュアル",
+        "旅行",
+        "街歩き"
+      ],
+      "spec1": "-",
+      "spec2": "-",
+      "spec3": "-",
+      "spec4": "-",
+      "spec5": "-",
+      "care": "-",
+      "note1": "-",
+      "note2": "-",
+      "recommended": "",
+      "isNew": "2026/11/1",
+      "popular": "",
+      "maleRecommended": "",
+      "femaleRecommended": "",
+      "published": true,
+      "stock": "在庫あり",
+      "smartRegiStock": [
+        {
+          "color": "sumi（墨色）",
+          "quantity": 2,
+          "status": "matched"
+        },
+        {
+          "color": "zouge（象牙色）",
+          "quantity": 2,
+          "status": "matched"
+        }
+      ]
+    },
+    {
+      "maker": "コニー株式会社",
+      "code": "CJMK-001",
+      "name": "JETTER MEISTER ZIPPER LONG WALLET",
+      "price": 47300,
+      "brand": "CREEZAN",
+      "category": "財布：長財布",
+      "subCategory": "",
+      "series": "",
+      "color": "ホワイト",
+      "colorGroup": "WHITE",
+      "material": "天然皮革・本革",
+      "size": "W190×H100×D20mm",
+      "weight": "約230g",
+      "title": "純白の気品と、豊岡の職人技が紡ぐ。大人のための最高峰レザーウォレット。",
+      "image": "https://artisan.itembox.cloud/product/015/000000001592/000000001592-06.jpg?size=l&w=ODAw&t=20261120105608",
+      "url": "https://shop.artisan-atelier.net/c/goods/toyookawallet/CJMK-001",
+      "tags": [
+        "レザー"
+      ],
+      "usageTags": [
+        "ユニセックス",
+        "ギフト"
+      ],
+      "spec1": "-",
+      "spec2": "-",
+      "spec3": "-",
+      "spec4": "-",
+      "spec5": "-",
+      "care": "-",
+      "note1": "-",
+      "note2": "-",
+      "recommended": "",
+      "isNew": "2026/11/22",
+      "popular": "",
+      "maleRecommended": "",
+      "femaleRecommended": "",
+      "published": true,
+      "stock": "取寄せ",
+      "smartRegiStock": [
+        {
+          "color": "ホワイト",
+          "quantity": 0,
+          "status": "matched"
+        }
+      ]
+    },
+    {
+      "maker": "コニー株式会社",
+      "code": "CJMK-002",
+      "name": "JETTER MEISTER TRAVEL WALLET",
+      "price": 56100,
+      "brand": "CREEZAN",
+      "category": "財布：長財布",
+      "subCategory": "",
+      "series": "",
+      "color": "ホワイト",
+      "colorGroup": "WHITE",
+      "material": "天然皮革・本革",
+      "size": "W220×H120×D15mm",
+      "weight": "約280g",
+      "title": "パスポートも航空券も外貨もスマートに。 旅の品格を上げるウォレットショルダー。",
+      "image": "https://artisan.itembox.cloud/product/015/000000001593/000000001593-06.jpg?size=l&w=ODAw&t=20261117134013",
+      "url": "https://shop.artisan-atelier.net/c/goods/toyookawallet/CJMK-002",
+      "tags": [
+        "レザー"
+      ],
+      "usageTags": [
+        "ユニセックス",
+        "ビジネス",
+        "ギフト",
+        "旅行"
+      ],
+      "spec1": "-",
+      "spec2": "-",
+      "spec3": "-",
+      "spec4": "-",
+      "spec5": "-",
+      "care": "-",
+      "note1": "-",
+      "note2": "-",
+      "recommended": "",
+      "isNew": "2026/11/22",
+      "popular": "",
+      "maleRecommended": "",
+      "femaleRecommended": "",
+      "published": true,
+      "stock": "取寄せ",
+      "smartRegiStock": [
+        {
+          "color": "ホワイト",
+          "quantity": 0,
+          "status": "matched"
+        }
+      ]
+    },
+    {
+      "maker": "コニー株式会社",
+      "code": "CJMK-003",
+      "name": "JETTER MEISTER CARD CASE",
+      "price": 24200,
+      "brand": "CREEZAN",
+      "category": "小物：名刺入れ、カード入れ",
+      "subCategory": "",
+      "series": "",
+      "color": "ホワイト",
+      "colorGroup": "WHITE",
+      "material": "天然皮革・本革",
+      "size": "W110×H70×D18mm",
+      "weight": "約55g",
+      "title": "ミニマムな佇まいに、約50枚の抱擁力。スマートなビジネスシーンを演出する名刺入れ。",
+      "image": "https://artisan.itembox.cloud/product/015/000000001594/000000001594-02.jpg?size=l&w=ODAw&t=20261120111808",
+      "url": "https://shop.artisan-atelier.net/c/goods/toyookawallet/CJMK-003",
+      "tags": [
+        "レザー"
+      ],
+      "usageTags": [
+        "ユニセックス",
+        "ビジネス",
+        "ギフト"
+      ],
+      "spec1": "-",
+      "spec2": "-",
+      "spec3": "-",
+      "spec4": "-",
+      "spec5": "-",
+      "care": "-",
+      "note1": "-",
+      "note2": "-",
+      "recommended": "",
+      "isNew": "2026/11/22",
+      "popular": "",
+      "maleRecommended": "",
+      "femaleRecommended": "",
+      "published": true,
+      "stock": "取寄せ",
+      "smartRegiStock": [
+        {
+          "color": "ホワイト",
+          "quantity": 0,
+          "status": "matched"
+        }
+      ]
+    },
+    {
+      "maker": "コニー株式会社",
+      "code": "CJMK-004",
+      "name": "JETTER MEISTER PASS CASE",
+      "price": 17600,
+      "brand": "CREEZAN",
+      "category": "小物：名刺入れ、カード入れ",
+      "subCategory": "",
+      "series": "",
+      "color": "ホワイト",
+      "colorGroup": "WHITE",
+      "material": "天然皮革・本革",
+      "size": "",
+      "weight": "",
+      "title": "",
+      "image": "",
+      "url": "",
+      "tags": [
+        "レザー"
+      ],
+      "usageTags": [
+        "ユニセックス",
+        "ギフト"
+      ],
+      "spec1": "-",
+      "spec2": "-",
+      "spec3": "-",
+      "spec4": "-",
+      "spec5": "-",
+      "care": "-",
+      "note1": "-",
+      "note2": "-",
+      "recommended": "",
+      "isNew": "2026/11/22",
+      "popular": "",
+      "maleRecommended": "",
+      "femaleRecommended": "",
+      "published": true,
+      "stock": "取寄せ",
+      "smartRegiStock": [
+        {
+          "color": "ホワイト",
+          "quantity": 0,
           "status": "matched"
         }
       ]
@@ -26824,7 +27289,7 @@
       "smartRegiStock": [
         {
           "color": "ホワイト",
-          "quantity": 0,
+          "quantity": 1,
           "status": "matched"
         }
       ]
@@ -26935,7 +27400,7 @@
         },
         {
           "color": "ホワイト",
-          "quantity": 1,
+          "quantity": 2,
           "status": "matched"
         }
       ]
@@ -27512,7 +27977,7 @@
         },
         {
           "color": "ホワイト",
-          "quantity": 0,
+          "quantity": 2,
           "status": "matched"
         }
       ]
@@ -27620,7 +28085,7 @@
         },
         {
           "color": "ホワイト",
-          "quantity": 2,
+          "quantity": 1,
           "status": "matched"
         }
       ]
@@ -28233,7 +28698,7 @@
       "smartRegiStock": [
         {
           "color": "オーク",
-          "quantity": 2,
+          "quantity": 1,
           "status": "matched"
         },
         {
@@ -28299,7 +28764,7 @@
         },
         {
           "color": "ブラック",
-          "quantity": 3,
+          "quantity": 2,
           "status": "matched"
         }
       ]
@@ -28887,7 +29352,7 @@
       "smartRegiStock": [
         {
           "color": "キャメル",
-          "quantity": 1,
+          "quantity": -1,
           "status": "matched"
         },
         {
@@ -29129,7 +29594,7 @@
         },
         {
           "color": "ブラック",
-          "quantity": 1,
+          "quantity": 0,
           "status": "matched"
         }
       ]
@@ -29179,12 +29644,12 @@
       "smartRegiStock": [
         {
           "color": "ゴールド",
-          "quantity": 0,
+          "quantity": 1,
           "status": "matched"
         },
         {
           "color": "シルバー",
-          "quantity": 0,
+          "quantity": 1,
           "status": "matched"
         }
       ]
@@ -29239,7 +29704,7 @@
         },
         {
           "color": "ネイビー",
-          "quantity": 1,
+          "quantity": 2,
           "status": "matched"
         },
         {
@@ -30039,7 +30504,7 @@
         },
         {
           "color": "オレンジ",
-          "quantity": 0,
+          "quantity": 1,
           "status": "matched"
         },
         {
@@ -30329,7 +30794,7 @@
         },
         {
           "color": "オレンジ",
-          "quantity": 2,
+          "quantity": 1,
           "status": "matched"
         },
         {
@@ -30359,7 +30824,7 @@
         },
         {
           "color": "レッド",
-          "quantity": 0,
+          "quantity": 1,
           "status": "matched"
         }
       ]
@@ -30597,7 +31062,7 @@
       "smartRegiStock": [
         {
           "color": "キャメル",
-          "quantity": 1,
+          "quantity": 0,
           "status": "matched"
         },
         {
@@ -30887,7 +31352,7 @@
       "smartRegiStock": [
         {
           "color": "カーキ",
-          "quantity": 1,
+          "quantity": 2,
           "status": "matched"
         },
         {
@@ -31217,12 +31682,12 @@
       "smartRegiStock": [
         {
           "color": "火山灰",
-          "quantity": 0,
+          "quantity": 2,
           "status": "matched"
         },
         {
           "color": "火山灰／墨",
-          "quantity": 0,
+          "quantity": 2,
           "status": "matched"
         }
       ]
@@ -31279,12 +31744,12 @@
       "smartRegiStock": [
         {
           "color": "火山灰",
-          "quantity": 0,
+          "quantity": 2,
           "status": "matched"
         },
         {
           "color": "火山灰／墨",
-          "quantity": 2,
+          "quantity": 3,
           "status": "matched"
         }
       ]
@@ -31336,12 +31801,12 @@
       "smartRegiStock": [
         {
           "color": "火山灰",
-          "quantity": 0,
+          "quantity": 2,
           "status": "matched"
         },
         {
           "color": "火山灰／墨",
-          "quantity": 0,
+          "quantity": 2,
           "status": "matched"
         }
       ]
@@ -31452,12 +31917,12 @@
       "smartRegiStock": [
         {
           "color": "火山灰",
-          "quantity": 0,
+          "quantity": 2,
           "status": "matched"
         },
         {
           "color": "火山灰／墨",
-          "quantity": 1,
+          "quantity": 2,
           "status": "matched"
         }
       ]
@@ -31511,7 +31976,7 @@
       "smartRegiStock": [
         {
           "color": "火山灰",
-          "quantity": 0,
+          "quantity": 1,
           "status": "matched"
         },
         {
@@ -31621,7 +32086,7 @@
       "smartRegiStock": [
         {
           "color": "オレンジ",
-          "quantity": 2,
+          "quantity": 3,
           "status": "matched"
         },
         {
@@ -31631,27 +32096,27 @@
         },
         {
           "color": "ダークブラウン",
-          "quantity": 2,
+          "quantity": 3,
           "status": "matched"
         },
         {
           "color": "ダークブラウン型押クロコ",
-          "quantity": 1,
+          "quantity": 3,
           "status": "matched"
         },
         {
           "color": "ブラウン",
-          "quantity": 2,
+          "quantity": 3,
           "status": "matched"
         },
         {
           "color": "ブラック",
-          "quantity": 2,
+          "quantity": 3,
           "status": "matched"
         },
         {
           "color": "ブラック型押エナメル",
-          "quantity": 2,
+          "quantity": 3,
           "status": "matched"
         }
       ]
@@ -32227,7 +32692,7 @@
       "smartRegiStock": [
         {
           "color": "グリーン",
-          "quantity": 2,
+          "quantity": 3,
           "status": "matched"
         },
         {
@@ -32286,7 +32751,7 @@
       "smartRegiStock": [
         {
           "color": "エクリュ",
-          "quantity": 2,
+          "quantity": 3,
           "status": "matched"
         }
       ]
@@ -32936,22 +33401,22 @@
         },
         {
           "color": "カーキ",
-          "quantity": 3,
+          "quantity": 2,
           "status": "matched"
         },
         {
           "color": "ネイビー",
-          "quantity": 1,
-          "status": "matched"
-        },
-        {
-          "color": "ブラック",
           "quantity": 0,
           "status": "matched"
         },
         {
-          "color": "ライトグレー",
+          "color": "ブラック",
           "quantity": 1,
+          "status": "matched"
+        },
+        {
+          "color": "ライトグレー",
+          "quantity": 2,
           "status": "matched"
         }
       ]
@@ -33597,7 +34062,7 @@
       "smartRegiStock": [
         {
           "color": "カーキ",
-          "quantity": 2,
+          "quantity": 0,
           "status": "matched"
         },
         {
@@ -33664,7 +34129,7 @@
       "smartRegiStock": [
         {
           "color": "カーキ",
-          "quantity": 1,
+          "quantity": 0,
           "status": "matched"
         },
         {
@@ -33732,7 +34197,7 @@
       "smartRegiStock": [
         {
           "color": "カーキ",
-          "quantity": 1,
+          "quantity": 0,
           "status": "matched"
         },
         {
@@ -34234,12 +34699,12 @@
         },
         {
           "color": "クロ",
-          "quantity": 2,
+          "quantity": 1,
           "status": "matched"
         },
         {
           "color": "ブルー",
-          "quantity": 2,
+          "quantity": 1,
           "status": "matched"
         },
         {
@@ -34572,7 +35037,7 @@
       "smartRegiStock": [
         {
           "color": "ブラック",
-          "quantity": 6,
+          "quantity": 3,
           "status": "matched"
         }
       ]
@@ -34629,7 +35094,7 @@
       "smartRegiStock": [
         {
           "color": "アイボリー",
-          "quantity": 2,
+          "quantity": 1,
           "status": "matched"
         },
         {
@@ -34639,7 +35104,7 @@
         },
         {
           "color": "ブラック",
-          "quantity": 1,
+          "quantity": 2,
           "status": "matched"
         }
       ]
@@ -34694,12 +35159,12 @@
       "smartRegiStock": [
         {
           "color": "アイボリー",
-          "quantity": 2,
+          "quantity": 1,
           "status": "matched"
         },
         {
           "color": "カーキ",
-          "quantity": 1,
+          "quantity": 2,
           "status": "matched"
         },
         {
@@ -34850,8 +35315,8 @@
       "size": "W100×H85×D28㎜",
       "weight": "約75g",
       "title": "",
-      "image": "",
-      "url": "",
+      "image": "https://artisan.itembox.cloud/product/015/000000001587/000000001587-08.jpg?size=l&w=ODAw&t=20261031200556",
+      "url": "https://shop.artisan-atelier.net/c/goods/toyookawallet/AL31",
       "tags": [
         "レザー",
         "Artisan限定"
@@ -34871,7 +35336,7 @@
       "note1": "-",
       "note2": "-",
       "recommended": "",
-      "isNew": "",
+      "isNew": "2026/10/31",
       "popular": "",
       "maleRecommended": "1",
       "femaleRecommended": "1",
@@ -34885,12 +35350,12 @@
         },
         {
           "color": "グリーン",
-          "quantity": 30,
+          "quantity": 28,
           "status": "matched"
         },
         {
           "color": "グレー",
-          "quantity": 19,
+          "quantity": 18,
           "status": "matched"
         }
       ]
@@ -34910,8 +35375,8 @@
       "size": "W80×H72×D18㎜",
       "weight": "約30g",
       "title": "",
-      "image": "",
-      "url": "",
+      "image": "https://artisan.itembox.cloud/product/015/000000001588/000000001588-07.jpg?size=l&w=ODAw&t=20261031204027",
+      "url": "https://shop.artisan-atelier.net/c/goods/toyookawallet/AL41",
       "tags": [
         "レザー",
         "Artisan限定"
@@ -34931,7 +35396,7 @@
       "note1": "-",
       "note2": "-",
       "recommended": "",
-      "isNew": "",
+      "isNew": "2026/10/31",
       "popular": "",
       "maleRecommended": "1",
       "femaleRecommended": "1",
@@ -34940,12 +35405,12 @@
       "smartRegiStock": [
         {
           "color": "イエローキャメル",
-          "quantity": 20,
+          "quantity": 17,
           "status": "matched"
         },
         {
           "color": "グリーン",
-          "quantity": 30,
+          "quantity": 29,
           "status": "matched"
         },
         {
@@ -34970,8 +35435,8 @@
       "size": "W100×H80×D25㎜",
       "weight": "約40g",
       "title": "",
-      "image": "",
-      "url": "",
+      "image": "https://artisan.itembox.cloud/product/015/000000001590/000000001590-07.jpg?size=l&w=ODAw&t=20261101025245",
+      "url": "https://shop.artisan-atelier.net/c/goods/toyookawallet/AL61",
       "tags": [
         "レザー",
         "Artisan限定"
@@ -34991,7 +35456,7 @@
       "note1": "-",
       "note2": "-",
       "recommended": "",
-      "isNew": "",
+      "isNew": "2026/10/31",
       "popular": "",
       "maleRecommended": "1",
       "femaleRecommended": "1",
@@ -35000,17 +35465,17 @@
       "smartRegiStock": [
         {
           "color": "イエローキャメル",
-          "quantity": 20,
+          "quantity": 16,
           "status": "matched"
         },
         {
           "color": "グリーン",
-          "quantity": 28,
+          "quantity": 24,
           "status": "matched"
         },
         {
           "color": "グレー",
-          "quantity": 19,
+          "quantity": 16,
           "status": "matched"
         }
       ]
@@ -35210,7 +35675,7 @@
       "smartRegiStock": [
         {
           "color": "イエロー",
-          "quantity": 3,
+          "quantity": 2,
           "status": "matched"
         },
         {
@@ -35220,7 +35685,7 @@
         },
         {
           "color": "チョコ",
-          "quantity": 6,
+          "quantity": 4,
           "status": "matched"
         },
         {
@@ -35235,7 +35700,7 @@
         },
         {
           "color": "レッド",
-          "quantity": 1,
+          "quantity": 0,
           "status": "matched"
         }
       ]
@@ -35290,7 +35755,7 @@
         },
         {
           "color": "グリーン",
-          "quantity": 2,
+          "quantity": 0,
           "status": "matched"
         },
         {
@@ -35451,7 +35916,7 @@
         },
         {
           "color": "紫",
-          "quantity": 1,
+          "quantity": 0,
           "status": "matched"
         },
         {
@@ -35466,7 +35931,7 @@
         },
         {
           "color": "橙",
-          "quantity": 3,
+          "quantity": 1,
           "status": "matched"
         }
       ]
@@ -35607,7 +36072,7 @@
       "smartRegiStock": [
         {
           "color": "---",
-          "quantity": 3,
+          "quantity": 2,
           "status": "matched"
         }
       ]
@@ -35748,7 +36213,7 @@
       "smartRegiStock": [
         {
           "color": "---",
-          "quantity": 5,
+          "quantity": 4,
           "status": "matched"
         }
       ]
@@ -35795,7 +36260,7 @@
       "smartRegiStock": [
         {
           "color": "---",
-          "quantity": 3,
+          "quantity": 2,
           "status": "matched"
         }
       ]
@@ -35936,7 +36401,7 @@
       "smartRegiStock": [
         {
           "color": "---",
-          "quantity": 4,
+          "quantity": 3,
           "status": "matched"
         }
       ]
@@ -36124,7 +36589,7 @@
       "smartRegiStock": [
         {
           "color": "---",
-          "quantity": 3,
+          "quantity": 4,
           "status": "matched"
         }
       ]
